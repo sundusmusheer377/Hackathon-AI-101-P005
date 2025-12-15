@@ -1,0 +1,14 @@
+[
+    {
+        "task": "Feed the cat",
+        "completed": true
+    },
+    {
+        "task": "Finish the project",
+        "completed": false
+    },
+    {
+        "task": "Upload the code",
+        "completed": false
+    }
+]
